@@ -170,7 +170,7 @@
                 {
                     "name": "",
                     "id": "e6fe8c4d-1398-4610-b494-c772d647e29e",
-                    "path": "<Keyboard>/f",
+                    "path": "<Mouse>/leftButton",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
@@ -181,7 +181,7 @@
                 {
                     "name": "",
                     "id": "733a371e-9302-49ca-b839-5f242d6533e6",
-                    "path": "<Keyboard>/space",
+                    "path": "<Keyboard>/shift",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
