@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 4336393863566951824}
   - component: {fileID: 7073318393987795231}
   - component: {fileID: 2532874821495533259}
-  - component: {fileID: 5947563509827546943}
+  - component: {fileID: 7374039896052064827}
   - component: {fileID: 4451923727280319374}
   m_Layer: 8
   m_Name: Player
@@ -208,8 +208,8 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 4
---- !u!70 &5947563509827546943
-CapsuleCollider2D:
+--- !u!61 &7374039896052064827
+BoxCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -242,9 +242,18 @@ CapsuleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.0013319254, y: 0.022681057}
-  m_Size: {x: 0.8592398, y: 1.8700472}
-  m_Direction: 0
+  m_Offset: {x: -0.0013668984, y: -0.53395313}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 0.56533563, y: 0.7320937}
+  m_EdgeRadius: 0
 --- !u!95 &4451923727280319374
 Animator:
   serializedVersion: 7
