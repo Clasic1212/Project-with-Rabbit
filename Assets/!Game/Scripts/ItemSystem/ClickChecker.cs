@@ -22,10 +22,10 @@ public class ClickChecker : MonoBehaviour
 
         if (hit.collider != null)
         {
-            var container = hit.collider.gameObject.GetComponent<ContainerInteractable>();
+            var container = hit.collider.gameObject.GetComponent<ContainerDamageable>();
             if (container != null)
             {
-                container.DoDamage();
+                container.GetDamaged();
             }
         }
     }

@@ -4,10 +4,8 @@ using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-public class ContainerInteractable : MonoBehaviour
+public class ContainerDamageable : EntityDamageable
 {
-    [SerializeField] private int durability = 3;
-
     private ItemContainer _itemContainer;
 
 
@@ -16,23 +14,9 @@ public class ContainerInteractable : MonoBehaviour
         _itemContainer = GetComponent<ItemContainer>();
     }
 
-    public void DoDamage()
+    private void DropAllItems()
     {
-        durability--;
-        if (durability <= 0)
-        {
-            DestroyContainer();
-            return;
-        }
-
-        // animations
-        Tween.ShakeLocalPosition(transform, new Vector3(.2f, .2f, 0), 0.3f);
-        Tween.ShakeLocalRotation(transform, new Vector3(0, 0, 10), .3f);
-    }
-
-    private void DestroyContainer()
-    {
-        // get stored items into world
+        // spawn stored items
         var itemStacks = _itemContainer.GetItems();
         foreach (var itemStack in itemStacks)
         {
@@ -42,7 +26,19 @@ public class ContainerInteractable : MonoBehaviour
                 worldItem.GetComponent<ItemPhysics>().DoDrop();
             }
         }
-        
+    }
+    
+    
+    // overriden methods
+    protected override void GetDestroyed()
+    {
+        DropAllItems();
         Destroy(gameObject);
+    }
+
+    protected override void PlayDamageAnimations()
+    {
+        Tween.ShakeLocalPosition(transform, new Vector3(.2f, .2f, 0), 0.3f);
+        Tween.ShakeLocalRotation(transform, new Vector3(0, 0, 10), .3f);
     }
 }
