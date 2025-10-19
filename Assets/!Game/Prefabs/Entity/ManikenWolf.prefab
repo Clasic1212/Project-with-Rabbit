@@ -10,7 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 6089405764430179174}
   - component: {fileID: 5419966693232709753}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Maneken_Wolf_0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -25,8 +25,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4588546806257492672}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.06, y: 2.05, z: 0}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -76,10 +76,10 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1526823571
+  m_SortingLayer: 1
   m_SortingOrder: 0
-  m_Sprite: {fileID: 3418953651862391623, guid: 04b9dbbc2588a2f4bbf146b42849a0f7, type: 3}
+  m_Sprite: {fileID: -7029343166849990213, guid: 04b9dbbc2588a2f4bbf146b42849a0f7, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -99,8 +99,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5841485618595639734}
-  - component: {fileID: 7740890314606720822}
-  m_Layer: 0
+  - component: {fileID: 8325201642499498694}
+  m_Layer: 7
   m_Name: ManikenWolf
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -123,8 +123,8 @@ Transform:
   - {fileID: 6089405764430179174}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!70 &7740890314606720822
-CapsuleCollider2D:
+--- !u!61 &8325201642499498694
+BoxCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -157,6 +157,15 @@ CapsuleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.016617775, y: 2.0190675}
-  m_Size: {x: 2.1617842, y: 4.2737145}
-  m_Direction: 0
+  m_Offset: {x: -0.02159071, y: -0.43451262}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 0.8380699, y: 1.0701694}
+  m_EdgeRadius: 0

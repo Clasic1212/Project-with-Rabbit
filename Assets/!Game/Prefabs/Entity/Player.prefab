@@ -12,9 +12,9 @@ GameObject:
   - component: {fileID: 4336393863566951824}
   - component: {fileID: 7073318393987795231}
   - component: {fileID: 2532874821495533259}
-  - component: {fileID: 5947563509827546943}
+  - component: {fileID: 7374039896052064827}
   - component: {fileID: 4451923727280319374}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Player
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -30,7 +30,7 @@ Transform:
   m_GameObject: {fileID: 8045017632280934204}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: -2.84, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -51,7 +51,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MovePlayer
   speed: 5
   dashPosition: 1
-  punchPrefab: {fileID: 2498617245518474715, guid: d066b9066c9257046af4d6be8abdb542, type: 3}
 --- !u!114 &7073318393987795231
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -209,8 +208,8 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 4
---- !u!70 &5947563509827546943
-CapsuleCollider2D:
+--- !u!61 &7374039896052064827
+BoxCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -243,9 +242,18 @@ CapsuleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.027786136, y: -0.14786935}
-  m_Size: {x: 1.2668962, y: 2.6604028}
-  m_Direction: 0
+  m_Offset: {x: -0.0013668984, y: -0.53395313}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 0.56533563, y: 0.7320937}
+  m_EdgeRadius: 0
 --- !u!95 &4451923727280319374
 Animator:
   serializedVersion: 7
@@ -278,7 +286,7 @@ GameObject:
   m_Component:
   - component: {fileID: 7486526453485853197}
   - component: {fileID: 4498244625529676344}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: MainHeroBunny_Sprite_2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -344,8 +352,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: -169949165
+  m_SortingLayer: 2
   m_SortingOrder: 1
   m_Sprite: {fileID: -3721054683220308843, guid: 53e6133f46b0fc4459afed07f47103c0, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}

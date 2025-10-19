@@ -12,9 +12,9 @@ TagManager:
   - 
   - Water
   - UI
-  - 
-  - 
-  - 
+  - Ground
+  - Props
+  - Player
   - 
   - 
   - 
@@ -41,6 +41,12 @@ TagManager:
   m_SortingLayers:
   - name: Default
     uniqueID: 0
+    locked: 0
+  - name: Props
+    uniqueID: 1526823571
+    locked: 0
+  - name: Player
+    uniqueID: 4125018131
     locked: 0
   m_RenderingLayers:
   - Default
