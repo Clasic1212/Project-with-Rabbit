@@ -5,33 +5,30 @@ public class MovePlayer : MonoBehaviour
 {
     public float speed;
     public float dashPosition = 1;
-    private Vector2 move = new Vector2();
+    private Vector2 _moveDir;
+    private Vector2 _lastMoveDir;
+    
     public void OnMove(InputAction.CallbackContext context) //Player Move
     {
-        move = context.ReadValue<Vector2>();
+        _moveDir = context.ReadValue<Vector2>();
+        if(context.performed) _lastMoveDir = _moveDir; // коли змінюється напрям, зберігати
     }
-    public void OnAttack(InputAction.CallbackContext context)
-    {
-        if (context.started) //Player Atack 
-        {
-            Debug.Log("Attack");
-        }
-    }
+  
     public void OnDash(InputAction.CallbackContext context)
     {
         if (context.started) //Player Dash 
         {
-            transform.Translate(move.normalized * dashPosition, Space.World);
+            transform.Translate(_moveDir.normalized * dashPosition, Space.World);
         }
     }
-    void Start()
-    {
-
-    }
-
 
     void Update()
     {
-        transform.Translate(move * Time.deltaTime * speed);
+        transform.Translate(_moveDir * Time.deltaTime * speed);
+    }
+
+    public Vector2 GetBodyDir()
+    {
+        return _lastMoveDir;
     }
 }
